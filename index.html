@@ -11,10 +11,10 @@
             box-sizing: border-box;
         }
         
-        body {
+        eyes {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: #333;
+            color: #764a4a;
             line-height: 1.6;
         }
         
@@ -50,7 +50,7 @@
         .dna-logo {
             width: 80px;
             height: 80px;
-            position: relative;
+            localisation: relative;
         }
         
         .helix {
@@ -75,24 +75,24 @@
         }
         
         .helix-strand:nth-child(2) {
-            border-color: #00cc66;
+            border-color: #764a4a;
             transform: rotateX(60deg) rotateY(60deg);
         }
         
         .helix-strand:nth-child(3) {
-            border-color: #ff6b6b;
+            border-color: #764a4a;
             transform: rotateX(60deg) rotateY(120deg);
         }
         
         h1 {
-            color: #2c3e50;
+            color: #764a4a;
             font-size: 2.5em;
             margin: 0;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
         }
         
         .subtitle {
-            color: #7f8c8d;
+            color: #764a4a;
             font-size: 1.1em;
             margin-top: 5px;
         }
@@ -113,7 +113,7 @@
         }
         
         nav a {
-            color: white;
+            color: black;
             text-decoration: none;
             padding: 8px 15px;
             border-radius: 5px;
@@ -121,12 +121,12 @@
         }
         
         nav a:hover {
-            background: #2c3e50;
+            background: #764a4a;
         }
         
         /* Hero Section */
         .hero {
-            background: white;
+            background: black;
             padding: 40px;
             border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.2);
@@ -134,20 +134,20 @@
         }
         
         .hero h2 {
-            color: #2c3e50;
+            color: #764a4a;
             margin-bottom: 20px;
             font-size: 2em;
         }
         
         .hero p {
-            color: #555;
+            color: #764a4a;
             font-size: 1.1em;
             line-height: 1.8;
         }
         
         /* Section des structures moléculaires */
         .structures-showcase {
-            background: white;
+            background: black;
             padding: 40px;
             border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.2);
@@ -155,7 +155,7 @@
         }
         
         .structures-showcase h2 {
-            color: #2c3e50;
+            color: #764a4a;
             text-align: center;
             margin-bottom: 30px;
             font-size: 2em;
@@ -177,7 +177,7 @@
         
         .structure-caption {
             margin-top: 15px;
-            color: #6c757d;
+            color: #764a4a;
             font-style: italic;
         }
         
@@ -191,7 +191,7 @@
         
         .stat-card {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            color: vert;
             padding: 25px;
             border-radius: 10px;
             text-align: center;
@@ -214,15 +214,15 @@
             opacity: 0.9;
         }
         
-        /* Molecule Cards */
-        .molecules {
+        /* M Cards */
+        .m {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 25px;
             margin-bottom: 30px;
         }
         
-        .molecule-card {
+        .m-card {
             background: white;
             border-radius: 15px;
             padding: 25px;
@@ -238,7 +238,7 @@
         }
         
         .molecule-card.featured {
-            border-left-color: #f39c12;
+            border-left-color: #764a4a;
             background: linear-gradient(135deg, #fff 0%, #fef5e7 100%);
         }
         
@@ -251,7 +251,7 @@
         }
         
         .molecule-card h3 {
-            color: #2c3e50;
+            color: #764a4a;
             margin-bottom: 15px;
             font-size: 1.5em;
             display: flex;
@@ -261,7 +261,7 @@
         
         .badge {
             background: #f39c12;
-            color: white;
+            color: vert;
             padding: 3px 10px;
             border-radius: 20px;
             font-size: 0.6em;
@@ -270,9 +270,9 @@
         }
         
         @keyframes pulse {
-            0% { transform: scale(1); }
+           100% { transform: scale(1); }
             50% { transform: scale(1.1); }
-            100% { transform: scale(1); }
+           0% { transform: scale(1); }
         }
         
         .molecule-info {
@@ -281,11 +281,11 @@
         
         .molecule-info p {
             margin: 8px 0;
-            color: #555;
+            color: #764a4a;
         }
         
         .molecule-info strong {
-            color: #2c3e50;
+            color: #764a4a;
         }
         
         .efficacy-bar {
@@ -302,7 +302,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: white;
+            color: vert;
             font-size: 0.85em;
             font-weight: bold;
             transition: width 1s ease-in-out;
@@ -310,7 +310,7 @@
         
         /* Table */
         .comparison-table {
-            background: white;
+            background: vert;
             border-radius: 15px;
             padding: 30px;
             box-shadow: 0 5px 20px rgba(0,0,0,0.1);
@@ -325,7 +325,7 @@
         
         th {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            color: vert;
             padding: 15px;
             text-align: left;
             font-weight: 600;
@@ -369,7 +369,7 @@
         }
         
         .adme-item h4 {
-            color: #2c3e50;
+            color: #764a4a;
             margin-bottom: 10px;
             display: flex;
             align-items: center;
@@ -386,12 +386,12 @@
             padding: 20px;
             border-radius: 15px;
             text-align: center;
-            color: #7f8c8d;
+            color: #764a4a;
             box-shadow: 0 5px 20px rgba(0,0,0,0.1);
         }
         
         .reference-link {
-            color: #3498db;
+            color: #764a4a;
             text-decoration: none;
             font-weight: 600;
         }
@@ -574,7 +574,7 @@
                 </div>
             </div>
 
-            <!-- Abiraterone -->
+            
             <div class="molecule-card">
                 <h3>Abiraterone Acetate</h3>
                 <div class="molecule-info">
@@ -632,7 +632,7 @@
             <table>
                 <thead>
                     <tr>
-                        <th>Drug</th>
+                        <
                         <th>Mechanism</th>
                         <th>OS Benefit</th>
                         <th>PFS Benefit</th>
